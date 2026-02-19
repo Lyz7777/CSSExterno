@@ -1,0 +1,132 @@
+/* ============================= */
+/* ESTILOS GENERALES DEL HEADER */
+/* ============================= */
+
+#header-content{
+    font-family: Arial, sans-serif; /* Tipo de letra */
+    font-style: italic; /* Texto en cursiva */
+    background-color: #51cdcd; /* Color de fondo del encabezado */
+    display: flex; /* Activa flexbox */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    text-align: center; 
+    padding: 10px; /* Espacio interno */
+    border: 1px solid #18b0b0; /* Borde */
+    border-radius: 5px; /* Bordes redondeados */
+    color: #063457; /* Color del texto */
+    margin-bottom: 10px; /* Espacio inferior */
+}
+
+/* ============================= */
+/* ESTILOS DEL LOGO */
+/* ============================= */
+
+.logo{
+    position: absolute; /* Posición fuera del flujo normal */
+    left: 330px; /* Ubicación horizontal */
+    width: 120px; /* Tamaño del logo */
+    height: auto; /* Mantiene proporción */
+    padding: 60px; /* Espaciado interno */
+}
+
+/* ============================= */
+/* ESTILOS DE LA SECCIÓN MÉDICOS */
+/* ============================= */
+
+.grid-container {
+  display: grid; /* Activa CSS Grid */
+  grid-template-columns: 33% 33% 33%; /* 3 columnas */
+  gap: 10px; /* Espacio entre columnas */
+  padding: 20px; /* Espacio interno */
+  border: 1px solid #3dc7c7;
+  border-radius: 5px;
+  background-color: #c9faff;
+  color: #323737;
+  margin-bottom: 10px;
+}
+
+/* ============================= */
+/* ESTILOS GENERALES DE CADA DOCTOR */
+/* ============================= */
+
+#doctor1, #doctor2, #doctor3, #doctor4, #doctor5, #doctor6{
+    border: 1px solid #2b7070;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+/* ============================= */
+/* ESTILOS INDIVIDUALES POR DOCTOR */
+/* ============================= */
+
+#doctor3, #doctor4{
+    background-color: #51d60e;
+    text-align: left;
+    padding-left: 15px;
+}
+
+#doctor1, #doctor6{
+    background-color: #cab70c;
+    text-align: right;
+    padding-right: 15px;
+}
+
+#doctor2, #doctor5{
+    background-color: #ff7676;
+    text-align: center;
+}
+
+/* ============================= */
+/* IMÁGENES DE LOS DOCTORES */
+/* ============================= */
+
+.doctor-img{
+    max-width: 110px;
+    height: auto;
+    display: block;
+    margin: 10px auto; /* Centrado automático */
+}
+
+/* ============================= */
+/* BOTONES */
+/* ============================= */
+
+.btn{
+    background-color: #18b0b0;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ============================= */
+/* CONTENEDOR PARA CENTRAR CONTENIDO */
+/* ============================= */
+
+.center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+/* ============================= */
+/* PIE DE PÁGINA */
+/* ============================= */
+
+#footer-container{
+    background-color: #51cdcd;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #18b0b0;
+    border-radius: 5px;
+}
+
+.pie{
+    margin: 5px;
+    font-size: 12px;
+    color: #073f3f;
+}
